@@ -1,8 +1,8 @@
-function addTwoNumber (a,b){
+//function addTwoNumber (a,b){
     //scope of the function or where we write our code is called function scope
     
 
-   let sum = a + b; // local variable 
+   // let sum = a + b; // local variable 
     console.log(`the sum of a and b is: {sum}.`);
 
     
